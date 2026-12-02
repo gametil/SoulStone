@@ -1,0 +1,172 @@
+# -------------------------------------------------------------
+# SOUL STONE — SHADOW EXTRACTION & ARMY CONFIGURATION
+# Inspired by Solo Leveling's Shadow Monarch
+# -------------------------------------------------------------
+
+# ================================================================
+# Soul Stone Artifact - Auto-Load Resource Pack Configuration
+# ================================================================
+resource-pack:
+  # Enable automatic resource pack sending when players join the server
+  enabled: true
+
+  # Optional external HTTPS URL (recommended for hosting panels/tunnels that block extra ports, e.g. mc-packs.net)
+  external-url: ""
+
+  # Direct download URL (.zip) - Clean Soul Stone Pack (196 KB)
+  url: "https://files.catbox.moe/4ycpd1.zip"
+
+  # 40-character SHA-1 hash for pack integrity and instantaneous local caching
+  hash: "8afe287e081085912a922c19cbd88a0c8648d973"
+
+  # Delay in ticks before sending pack prompt after join (60 ticks = 3s so it doesn't collide with other join packs)
+  delay_ticks: 60
+
+  # Set to true if players MUST accept the resource pack to play
+  required: false
+
+  # Prompt message shown on the player's screen when receiving the pack
+  prompt: "§6§l✦ SOUL STONE ARTIFACT ✦§r\n§7Please accept the resource pack to see the glowing fiery Soul Stone crystal & custom models!"
+
+  # Embedded local HTTP server fallback
+  internal-server:
+    enabled: false
+    port: 8086
+
+# Soul Stone Item Settings
+items:
+  soul_stone:
+    # Base material for the custom Soul Stone item (default: NETHER_STAR)
+    material: "NETHER_STAR"
+    # CustomModelData ID linked to the SoulStone-ResourcePack (default: 10001)
+    custom_model_data: 10001
+    # Ambient flame and soul ember particles swirling around player when holding the Soul Stone
+    enable_holding_effects: true
+
+# Soul Stone Crafting & Death Dissipation
+crafting:
+  # Enable crafting in Crafting Table
+  enabled: true
+  # When player dies holding/having stone, prevent drop & make it dissolve
+  dissolve_on_death: true
+  # Play dark smoke & shatter sound upon death
+  enable_death_dissolve_effects: true
+  # Recipe ingredients:
+  # Row 1: Amethyst Shard | Soul Sand | Amethyst Shard
+  # Row 2: Soul Sand | Nether Star | Soul Sand
+  # Row 3: Obsidian | Crying Obsidian | Obsidian
+  shape:
+    - "ASA"
+    - "SNS"
+    - "OCO"
+  ingredients:
+    A: "AMETHYST_SHARD"
+    S: "SOUL_SAND"
+    N: "NETHER_STAR"
+    O: "OBSIDIAN"
+    C: "CRYING_OBSIDIAN"
+
+# Army Settings
+army:
+  # Maximum number of shadow soldiers a master can own
+  max_capacity: 50
+  # Distance from master before soldier teleports
+  teleport_distance: 24.0
+  # Distance from master before soldier starts pathfinding
+  follow_distance: 3.5
+  # Pathfinding movement speed multiplier
+  follow_speed: 1.25
+  # Automatically target nearby hostile monsters
+  auto_defend_hostiles: true
+
+# Soul Extraction Rules
+extraction:
+  # If true, souls are automatically extracted immediately upon kill if conditions met.
+  # If false, a dark Soul Remnant appears and owner must right-click it with the Soul Stone to trigger "ARISE".
+  auto_extract_on_kill: true
+  # Allow extracting yourself if you die (set to true for solo local testing)
+  allow_self_kill_extraction: false
+  # Combat tag window in seconds for indirect player deaths (knockback fall, fire tick, drowning, void)
+  combat_tag_window_seconds: 15
+  # Require killer to hold Soul Stone in main/off-hand when killing victim (false allows sword/axe/bow kills)
+  require_holding_stone_on_kill: false
+  # Require killer to have a Soul Stone in their inventory
+  require_stone_in_inventory: true
+  # If true and killer has no Soul Stone in their inventory, automatically awaken & grant one upon player kill!
+  # Set to false so the Soul Stone must be forged/crafted, preventing unwanted item spawning in PvP
+  auto_grant_stone_if_missing: false
+  # How long (in seconds) a defeated player's Soul Remnant remains in the world before dissipating
+  remnant_duration_seconds: 45
+  # Cooldown (in seconds) between extractions for a Soul Stone owner (0 = disabled for seamless PvP)
+  owner_cooldown_seconds: 0
+  # Anti-Farming: Minimum cooldown between attempts on the same victim (0 = disabled)
+  victim_cooldown_seconds: 0
+
+# Shadow Soldier Recovery
+recovery:
+  # When a soldier's HP hits 0, it dissipates to shadow storage.
+  # Cooldown in seconds before the master can summon it again.
+  defeated_soldier_cooldown_seconds: 60
+
+# Visual and Audio Settings
+effects:
+  # Display large epic screen Title "ARISE"
+  enable_cinematic_title: true
+  # Play dark magical sounds (Wither, Warden, Respawn Anchor)
+  enable_dark_sounds: true
+  # Give soldiers glowing purple outline (DARK_PURPLE team)
+  enable_glowing_purple: true
+  # Trailing black smoke & purple eye particles
+  enable_ambient_particles: true
+
+# Base Ranks and Stats for Shadow Soldiers
+ranks:
+  soldier:
+    display: "&7Soldier"
+    health: 30.0
+    damage: 6.0
+    speed: 0.28
+  elite:
+    display: "&bElite"
+    health: 40.0
+    damage: 8.0
+    speed: 0.30
+  knight:
+    display: "&dKnight"
+    health: 50.0
+    damage: 10.0
+    speed: 0.32
+  commander:
+    display: "&5Commander"
+    health: 70.0
+    damage: 13.0
+    speed: 0.35
+  grand_marshal:
+    display: "&6&lGrand Marshal"
+    health: 100.0
+    damage: 16.0
+    speed: 0.38
+
+# Shadow Guardian Boss Settings
+boss:
+  detection_radius: 80.0
+  arena_radius: 96.0
+  retaliation_duration_ticks: 100
+  retaliation_switch_min_damage: 4.0
+  max_health: 120.0
+  attack_damage: 9.0
+  movement_speed: 0.34
+  ignored_fake_players:
+    - "Technoblade"
+    - "Dream"
+  crit_chance: 0.15
+  crit_multiplier: 1.5
+  crit_cooldown_ticks: 60
+  knockback_resistance: 0.40
+  shockwave_cooldown_ticks: 200
+  shockwave_damage: 6.0
+  shockwave_radius: 5.5
+  execution_cooldown_ticks: 280
+  execution_multiplier: 1.75
+  aegis_cooldown_ticks: 240
+  aura_interval_ticks: 80

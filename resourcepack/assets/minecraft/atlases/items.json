@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "item",
+      "prefix": "item/"
+    },
+    {
+      "type": "single",
+      "resource": "soulstone:item/soul_stone"
+    },
+    {
+      "type": "single",
+      "resource": "soulstone:item/soul_stone_e"
+    }
+  ]
+}

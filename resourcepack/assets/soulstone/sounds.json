@@ -1,0 +1,65 @@
+{
+  "soulstone.arise": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:arise",
+        "stream": false
+      }
+    ]
+  },
+  "soulstone.extract": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:extract",
+        "stream": false
+      }
+    ]
+  },
+  "soulstone.summon": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:summon",
+        "stream": false
+      }
+    ]
+  },
+  "soulstone.dismiss": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:dismiss",
+        "stream": false
+      }
+    ]
+  },
+  "soulstone.heartbeat": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:heartbeat",
+        "stream": false
+      }
+    ]
+  },
+  "soulstone.strike": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:strike",
+        "stream": false
+      }
+    ]
+  },
+  "soulstone.slash": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "soulstone:slash",
+        "stream": false
+      }
+    ]
+  }
+}

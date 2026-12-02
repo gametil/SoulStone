@@ -1,0 +1,27 @@
+name: SoulStone
+version: '1.0.0'
+main: com.roopkotha.soulstone.SoulStonePlugin
+api-version: '1.21'
+description: Soul Stone Shadow Monarch System with Unique Soul Tracking for Paper 1.21.x
+authors: [RoopKotha]
+softdepend: [SkinsRestorer]
+commands:
+  soulstone:
+    description: Master command for Soul Stone
+    usage: /soulstone [give|menu|summon|dismiss|list|reload]
+    aliases: [ss, shadowarmy]
+    permission: soulstone.use
+  arise:
+    description: ARISE command to summon your shadow army
+    usage: /arise [all|name]
+    permission: soulstone.use
+permissions:
+  soulstone.use:
+    description: Allows using Soul Stone items and army commands
+    default: true
+  soulstone.extract:
+    description: Allows extracting player souls in PvP
+    default: true
+  soulstone.admin:
+    description: Allows giving Soul Stones and managing souls
+    default: op

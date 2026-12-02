@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "soulstone",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "nether_star": {
+      "textures": "textures/items/soul_stone"
+    },
+    "soul_stone": {
+      "textures": "textures/items/soul_stone"
+    }
+  }
+}

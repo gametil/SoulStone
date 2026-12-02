@@ -1,0 +1,23 @@
+# Build artifacts & compiled outputs
+bin/
+bin_test/
+target/
+build/
+out/
+*.class
+*.jar
+
+# Dependencies / local server runtime
+libs/
+test_paper_server/
+test_clients/
+temp_extract/
+temp_player/
+
+# Archives & Python cache
+*.zip
+*.mcpack
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

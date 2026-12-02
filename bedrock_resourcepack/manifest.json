@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "\u00a76\u00a7l\u2726 SOUL STONE \u2726 \u00a77- Roop Kotha Bedrock Pack",
+    "name": "Soul Stone Bedrock Pack",
+    "uuid": "4a18d196-189a-4c91-9e73-b3c6218d6f10",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Soul Stone Bedrock Textures",
+      "type": "resources",
+      "uuid": "7b29e287-29ab-4d82-8e84-c4d7329e7a21",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
